@@ -1,0 +1,20 @@
+{
+ "kwh_year": 9744.989916318278,
+ "fixed_eur": 3118.396773221849,
+ "extra_meter_eur": 25.0,
+ "dynamic_unshifted": 3411.6555566893576,
+ "shifted": 2933.936702619739,
+ "shifted_m3": 2711.0244770671784,
+ "day_ahead_only_m3": 2741.7468283984203,
+ "perfect_m3": 2689.3828789697473,
+ "switching_saving": -318.2587834675087,
+ "shifting_saving": 477.7188540696184,
+ "module3_saving": 222.9122255525608,
+ "forecast_gain_m3": 30.722351331241953,
+ "share_of_perfect_m3": 0.9700368035992184,
+ "breakeven_fixed_ct": {
+  "unshifted": 35.265870834146014,
+  "shifted": 30.363671261115527,
+  "shifted_m3": 28.076216605269373
+ }
+}
