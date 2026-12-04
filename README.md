@@ -4,6 +4,13 @@ How much does a German household save on a dynamic electricity tariff, and how m
 
 **[Interactive case study](https://abeer-khan.vercel.app/projects/dynamic-tariff-optimizer)** · Python, SQL, linear programming, forecasting
 
+## In plain words
+
+- **What a dynamic tariff is:** on a normal contract a unit of electricity (kWh) costs the same all day. On a dynamic tariff the price changes every 15 minutes with the market: cheap at night and when it is windy or sunny, expensive in the evening.
+- **Why it can save money:** an electric car, a heat pump and a home battery don't need power at one exact moment. Software can run them in the cheap hours instead.
+- **What I built:** a program that plans, every afternoon, when the car charges, the heat pump runs and the battery fills, using the prices published for the next day. I replayed a full year of real German prices to see what an example home in Berlin would have paid.
+- **What I found:** smart timing saved this home €701 a year. Just switching to a dynamic tariff *without* changing when power is used made it €318 more expensive than a 32 ct fixed contract.
+
 ![Cost per year and average day](docs/result.png)
 
 ## Problem
@@ -21,6 +28,8 @@ Example home: 3,500 kWh household use, electric car (12,000 km/yr), heat pump (1
 | + time-variable grid fee (§14a Module 3) | €2,736 | 28.1 ct/kWh |
 
 <sub>*Including €25/yr extra smart-meter cost and battery wear; base fees assumed equal. Device purchase costs are not included.</sub>
+
+*§14a Module 3* is a German rule since 2025: if the grid operator may slow a car charger or heat pump in rare emergencies, the home gets a cheaper grid fee at night and pays a higher one in the evening.
 
 - **Shifting is worth €478 a year, and Module 3 adds another €223.** Neither figure depends on which fixed tariff you compare with.
 - **Switching without shifting can lose money.** Against an example fixed price of 32 ct/kWh, this home pays €318 *more* per year. Prices in autumn 2026 were unusually high, which weighs on the result.
