@@ -6,7 +6,7 @@ How much does a German household save on a dynamic electricity tariff, and how m
 
 ## In plain words
 
-- **What a dynamic tariff is:** on a normal contract a unit of electricity (kWh) costs the same all day. On a dynamic tariff the price changes every 15 minutes with the market: cheap at night and when it is windy or sunny, expensive in the evening.
+- **What a dynamic tariff is:** on a normal contract a unit of electricity (kWh) costs the same all day. On a dynamic tariff the price changes every 15 minutes with the market: cheap when it is sunny (around midday) or windy, expensive in the evening. Tomorrow's prices are published every afternoon, so a home can plan ahead.
 - **Why it can save money:** an electric car, a heat pump and a home battery don't need power at one exact moment. Software can run them in the cheap hours instead.
 - **What I built:** a program that plans, every afternoon, when the car charges, the heat pump runs and the battery fills, using the prices published for the next day. I replayed a full year of real German prices to see what an example home in Berlin would have paid.
 - **What I found:** smart timing saved this home €701 a year. Just switching to a dynamic tariff *without* changing when power is used made it €318 more expensive than a 32 ct fixed contract.
